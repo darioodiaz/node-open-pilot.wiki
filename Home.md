@@ -7,5 +7,5 @@
 
 ## Software:
 
-* Instalar y usar node-open-pilot [Instalando NOP](github)
+* Instalar y usar node-open-pilot [Instalando NOP](https://github.com/darioodiaz/open-node-pilot/wiki/Instalando-NOP)
 * How to use & install node-open-pilot [Installing NOP](github)
