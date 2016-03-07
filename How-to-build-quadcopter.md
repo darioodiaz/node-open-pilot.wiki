@@ -16,4 +16,4 @@ Optional:
 
 * [MPU 6050](http://www.amazon.com/Kootek-MPU-6050-MPU6050-sensors-Accelerometer/dp/B008BOPN40/)
 
-NOTA: this little drone can't lift heavy things so the better battery is 250-500 mAh, more heavier the battery less weight drone can take
+NOTE: this little drone can't lift heavy things so the better battery is 250-500 mAh, more heavier the battery less weight drone can take
