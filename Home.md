@@ -14,8 +14,8 @@
 
 ### English:
 
-* How to use & install node-open-pilot [Installing NOP](github)
+* [How to use & install node-open-pilot](https://github.com/darioodiaz/node-open-pilot/wiki/Installing-NOP)
 
 ### Spanish:
 
-* Instalar y usar node-open-pilot [Instalando NOP](https://github.com/darioodiaz/open-node-pilot/wiki/Instalando-NOP)
+* [Instalar y usar node-open-pilot](https://github.com/darioodiaz/open-node-pilot/wiki/Instalando-NOP)
