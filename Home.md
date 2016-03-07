@@ -4,7 +4,7 @@
 
 ### English:
 
-* How to build quadcopter [Hardware guide](github)
+* [How to build quadcopter](https://github.com/darioodiaz/node-open-pilot/wiki/How-to-build-quadcopter)
 
 ### Spanish:
 
